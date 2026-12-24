@@ -61,3 +61,9 @@ The current source uses the demonstration PIN `1234`, stored in `CampusFix.h`. C
 - Names and descriptions are single-line text.
 - No timestamps, contact details, attachments or status-change history.
 - Location search is a case-sensitive substring search.
+
+🎥 Project Demonstration (Project Vlog) Youtube Video
+
+Watch the complete demonstration of CampusFix, including its features and working functionality.
+
+"▶ Watch CampusFix Project Demonstration on YouTube" (https://youtu.be/bUwiBCo3VHk)
